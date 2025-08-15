@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>d,concertic. — Jual Tiket Konser</title>
+  <meta name="description" content="d,concertic. — Toko tiket konser online. Cepat, aman, terpercaya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">🎟️</div>
+        <div class="brand-text">
+          <h1>d,concertic.</h1>
+          <span class="tagline">Tiket konser cepat & terpercaya</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#produk">Produk</a>
+        <a href="#terlaris">Terlaris</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kritik">Kritik & Saran</a>
+        <button class="btn cart-btn" id="openCart">Keranjang <span class="cart-count" id="cartCount">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h2>Mulai dari <span class="accent">pre-sale</span> sampai <span class="accent">VIP</span>, semua di sini.</h2>
+          <p>Beli tiket konser favoritmu—tanpa ribet, tanpa takut kehabisan. Keamanan transaksi terjamin.</p>
+          <div class="hero-cta">
+            <a href="#terlaris" class="btn primary">Lihat Terlaris</a>
+            <a href="#produk" class="btn outline">Jelajahi Semua</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/img/hero-poster.svg" alt="Ilustrasi tiket konser" />
+        </div>
+      </div>
+    </section>
+
+    <section id="terlaris" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h3>Produk Terlaris</h3>
+          <p>Maksimal 5 item—selalu update dari penjualan terbaru.</p>
+        </div>
+
+        <div class="slider" id="bestsellerSlider" aria-label="Slider Produk Terlaris">
+          <button class="slider-nav prev" id="sliderPrev" aria-label="Sebelumnya">&#10094;</button>
+          <div class="slider-track" id="sliderTrack">
+            <!-- Kartu terlaris di-render oleh JS -->
+          </div>
+          <button class="slider-nav next" id="sliderNext" aria-label="Selanjutnya">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h3>Semua Konser</h3>
+          <div class="filters">
+            <input type="search" id="searchInput" placeholder="Cari artis/venue..." aria-label="Cari produk" />
+            <select id="sortSelect" aria-label="Urutkan">
+              <option value="pop">Populer</option>
+              <option value="asc">Harga: Termurah</option>
+              <option value="desc">Harga: Termahal</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid" id="productGrid">
+          <!-- Kartu produk di-render oleh JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h3>Testimoni Pelanggan</h3>
+          <p>Real dari pembeli kami. Kamu juga bisa ikut menambahkan.</p>
+        </div>
+
+        <div class="testi-list" id="testiList">
+          <!-- Testimoni di-render oleh JS -->
+        </div>
+
+        <div class="card form-card">
+          <h4>Tambah Testimoni</h4>
+          <form id="testiForm">
+            <div class="form-row">
+              <label for="tName">Nama</label>
+              <input id="tName" type="text" placeholder="Namamu" required />
+            </div>
+            <div class="form-row">
+              <label for="tMsg">Pesan</label>
+              <textarea id="tMsg" rows="3" placeholder="Ceritakan pengalamanmu" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Kirim Testimoni</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="kritik" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h3>Kritik & Saran</h3>
+          <p>Bantu kami jadi lebih baik.</p>
+        </div>
+
+        <div class="card form-card">
+          <form id="feedbackForm">
+            <div class="form-row">
+              <label for="fbEmail">Email (opsional)</label>
+              <input id="fbEmail" type="email" placeholder="emailmu@contoh.com" />
+            </div>
+            <div class="form-row">
+              <label for="fbMsg">Pesan</label>
+              <textarea id="fbMsg" rows="3" placeholder="Sampaikan kritik/saranmu" required></textarea>
+            </div>
+            <button class="btn" type="submit">Kirim</button>
+          </form>
+          <p id="feedbackThanks" class="muted" hidden>Terima kasih! Masukanmu tersimpan di perangkat ini.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo">🎟️</div>
+        <div>
+          <strong>d,concertic.</strong>
+          <p class="muted">Jl. MarkLEE disini</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <ul>
+          <li>IG: <span>@d,concertic.</span></li>
+          <li>TikTok: <span>@d,concertic.</span></li>
+          <li>Email: <span>d,concertic@gmail.com</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Tindakan</h5>
+        <button class="btn outline" id="openCartFooter">Lihat Keranjang</button>
+        <button class="btn primary" id="checkoutBtnFooter">Checkout</button>
+      </div>
+    </div>
+    <div class="container tiny">
+      <p class="muted">© <span id="yearNow"></span> d,concertic. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle" role="dialog">
+    <div class="cart-header">
+      <h4 id="cartTitle">Keranjang Belanja</h4>
+      <button class="icon-btn" id="closeCart" aria-label="Tutup">✕</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="total">
+        <span>Total</span>
+        <strong id="cartTotal">Rp0</strong>
+      </div>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
